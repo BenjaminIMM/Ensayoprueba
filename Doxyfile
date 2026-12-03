@@ -1,0 +1,10 @@
+PROJECT_NAME           = "appsegura"
+PROJECT_BRIEF          = "Servicio Flask DevSecOps - OCY1102"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = app.py
+FILE_PATTERNS          = *.py
+OPTIMIZE_OUTPUT_JAVA   = YES
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
